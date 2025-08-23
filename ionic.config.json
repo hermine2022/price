@@ -1,0 +1,7 @@
+{
+  "name": "Comparateur",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}

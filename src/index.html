@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Comparateur de Prix</title>
+  <style>
+    /* Reset */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: "Segoe UI", sans-serif;
+      line-height: 1.6;
+      background: #f9f9f9;
+      color: #333;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 50px;
+      background: white;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .logo {
+      font-size: 24px;
+      font-weight: bold;
+      color: #0077ff;
+    }
+
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: #333;
+      font-weight: 500;
+    }
+
+    nav a:hover {
+      color: #0077ff;
+    }
+
+    .btn-primary {
+      background: #0077ff;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: background 0.3s;
+    }
+
+    .btn-primary:hover {
+      background: #005fcc;
+    }
+
+    /* Hero */
+    .hero {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 80px 100px;
+      background: linear-gradient(to right, #e6f0ff, #ffffff);
+    }
+
+    .hero-text {
+      max-width: 50%;
+    }
+
+    .hero-text h1 {
+      font-size: 48px;
+      color: #0a2a66;
+    }
+
+    .hero-text p {
+      margin: 20px 0;
+      font-size: 18px;
+      color: #555;
+    }
+
+    .hero img {
+      width: 400px;
+      border-radius: 20px;
+      box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+    }
+
+    /* Features */
+    .features {
+      text-align: center;
+      padding: 60px 50px;
+      background: white;
+    }
+
+    .features h2 {
+      font-size: 32px;
+      margin-bottom: 30px;
+      color: #0a2a66;
+    }
+
+    .feature-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 30px;
+    }
+
+    .feature {
+      background: #f1f6ff;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+    }
+
+    .feature h3 {
+      color: #0077ff;
+      margin-bottom: 15px;
+    }
+
+    /* CTA */
+    .cta {
+      text-align: center;
+      padding: 70px 30px;
+      background: #0077ff;
+      color: white;
+    }
+
+    .cta h2 {
+      font-size: 28px;
+      margin-bottom: 20px;
+    }
+
+    /* Responsive */
+    @media(max-width: 900px) {
+      .hero {
+        flex-direction: column;
+        text-align: center;
+      }
+      .hero-text { max-width: 100%; }
+      .hero img { margin-top: 30px; width: 100%; max-width: 300px; }
+      .feature-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="logo">Comparateur+</div>
+    <nav>
+      <a href="#">Accueil</a>
+      <a href="#">Produits</a>
+      <a href="#">Contact</a>
+      <a href="#" class="btn-primary">Connexion</a>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Trouvez les meilleurs prix en un clic</h1>
+      <p>Comparez les prix des supermarchés, économisez et achetez malin avec notre application simple et rapide.</p>
+      <a href="#" class="btn-primary">Essayer maintenant</a>
+    </div>
+    <img src="https://cdn-icons-png.flaticon.com/512/3081/3081559.png" alt="Shopping cart">
+  </section>
+
+  <!-- Features -->
+  <section class="features">
+    <h2>Pourquoi choisir Comparateur+</h2>
+    <div class="feature-grid">
+      <div class="feature">
+        <h3>🔍 Comparaison rapide</h3>
+        <p>Analysez les prix en quelques secondes entre vos supermarchés préférés.</p>
+      </div>
+      <div class="feature">
+        <h3>📊 Suivi des prix</h3>
+        <p>Consultez l’évolution des prix et repérez les meilleures opportunités.</p>
+      </div>
+      <div class="feature">
+        <h3>💸 Économisez</h3>
+        <p>Faites des économies en choisissant les produits les moins chers.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Call to Action -->
+  <section class="cta">
+    <h2>Prêt à économiser dès aujourd’hui ?</h2>
+    <a href="#" class="btn-primary">Créer un compte gratuit</a>
+  </section>
+
+</body>
+</html>
